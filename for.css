@@ -1,0 +1,134 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  overflow: hidden;
+}
+
+/* CENTER */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* TITLE */
+.title {
+  position: absolute;
+  top: 20px;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* INPUT GROUP */
+.input-group {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  margin-bottom: 15px;
+}
+
+/* INPUT */
+.input-group input {
+  width: 100%;
+  padding: 16px 12px;
+  font-size: 16px;
+  border-radius: 14px;
+  border: 2px solid transparent;
+  background: rgba(255, 255, 255, 0.4);
+  color: #000;
+  transition: 0.3s ease;
+}
+
+button:hover {
+    font-size: 2.2rem;
+}
+
+/* REMOVE BLACK BORDER */
+.input-group input:focus {
+  outline: none;
+}
+
+/* GLOW EFFECT */
+.input-group.glow input {
+  border-color: #ff1493;
+  box-shadow: 0 0 12px rgba(255, 20, 147, 0.8);
+}
+
+/* FLOATING LABEL */
+.input-group label {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 16px;
+  color: #555;
+  background: transparent;
+  padding: 0 6px;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* LABEL FLOAT TO TOP */
+.input-group input:focus + label,
+.input-group input:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #ff1493;
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  max-width: 320px;
+  padding: 14px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ff4081, #ff1493);
+  color: white;
+  cursor: pointer;
+  box-shadow: 0 0 12px #000;
+}
+
+
+
+button:active {
+  transform: scale(0.96);
+}
+
+/* FLOATING HEARTS */
+.hearts::before {
+  content: "❤️ 💖 💕 💗 💓";
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  font-size: 30px;
+  animation: floatHearts 8s linear infinite;
+}
+
+@keyframes floatHearts {
+  0% {
+    top: 100%;
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    top: -20%;
+    opacity: 0;
+  }
+}

@@ -1,0 +1,40 @@
+body {
+  background: linear-gradient(135deg,#ff9a9e,#fad0c4);
+  min-height: 100vh;
+  text-align: center;
+  padding: 20px;
+  font-family: Arial;
+}
+
+.top {
+  font-size: 26px;
+  margin-bottom: 40px;
+}
+
+.smile {
+  font-size: 90px;
+  cursor: pointer;
+}
+
+#bigWish {
+  display: none;
+  font-size: 24px;
+  margin-top: 30px;
+  animation: slide 0.8s ease;
+}
+
+@keyframes slide {
+  from {transform: translateY(-100px); opacity:0;}
+  to {transform: translateY(0); opacity:1;}
+}
+
+button {
+  margin-top: 40px;
+  padding: 14px 30px;
+  border-radius: 30px;
+  border: none;
+  background: #ff1493;
+  color: white;
+  font-size: 16px;
+  box-shadow: 0 0 12px rgb(50, 47, 47);
+}
